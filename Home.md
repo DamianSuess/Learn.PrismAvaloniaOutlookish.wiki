@@ -28,6 +28,7 @@ If you'd like to add a feature, create an issue and/or an accompanying PR, so we
   * https://github.com/NathanielACollier/dotnetLib_nac.Forms/blob/master/nac.Forms/Form.Tabs.cs
   * [Navigation with TabControl - Blog](https://wiki.bananeatomic.fr/wiki/Prism_navigation_with_tabcontrol)
   * [Extending Prism and Add Tabs Async (Xamarin.Forms) - YouTube](https://www.youtube.com/watch?v=Ql1bNC4xqQY&t=1s)
+  * [Custom Region Adapter - YouTube](https://www.youtube.com/watch?v=-DvtGorOfD8&t=265s)
   * [Mastering TabControl - PluralSight](https://app.pluralsight.com/library/courses/prism-mastering-tabcontrol/table-of-contents)
   * [Preventing Tab Switching with IConfirmNavigationRequest- StackOverflow](https://stackoverflow.com/questions/13412315/wpf-prism-preventing-tab-switching-using-iconfirmnavigationrequest-not-working)
 * Upgrade to Avalonia v11.x
