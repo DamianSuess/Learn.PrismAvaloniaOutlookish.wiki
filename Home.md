@@ -23,9 +23,9 @@ If you'd like to add a feature, create an issue and/or an accompanying PR, so we
 ## Future Features
 
 * Tabbed Page Active Aware Behavior
-  * https://github.com/PrismLibrary/Prism/blob/master/src/Maui/Prism.Maui/Behaviors/MultiPageActiveAwareBehavior.cs
-  * https://gist.github.com/tiesmaster/cf9e808e744e8f0cc2f4#file-iregionhostedintabcontrolaware-cs
-  * https://github.com/NathanielACollier/dotnetLib_nac.Forms/blob/master/nac.Forms/Form.Tabs.cs
+  * [GitHub - Prism MultiPageActiveAwareBehavior](https://github.com/PrismLibrary/Prism/blob/master/src/Maui/Prism.Maui/Behaviors/MultiPageActiveAwareBehavior.cs)
+  * [GitHub Gist - IRegionHosted in TabControl](https://gist.github.com/tiesmaster/cf9e808e744e8f0cc2f4#file-iregionhostedintabcontrolaware-cs)
+  * [GitHub - Form.Tabs](https://github.com/NathanielACollier/dotnetLib_nac.Forms/blob/master/nac.Forms/Form.Tabs.cs)
   * [Navigation with TabControl - Blog](https://wiki.bananeatomic.fr/wiki/Prism_navigation_with_tabcontrol)
   * [Extending Prism and Add Tabs Async (Xamarin.Forms) - YouTube](https://www.youtube.com/watch?v=Ql1bNC4xqQY&t=1s)
   * [Custom Region Adapter - YouTube](https://www.youtube.com/watch?v=-DvtGorOfD8&t=265s)
