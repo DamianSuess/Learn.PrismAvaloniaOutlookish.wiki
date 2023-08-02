@@ -28,4 +28,5 @@ If you'd like to add a feature, create an issue and/or an accompanying PR, so we
   * https://github.com/NathanielACollier/dotnetLib_nac.Forms/blob/master/nac.Forms/Form.Tabs.cs
   * https://wiki.bananeatomic.fr/wiki/Prism_navigation_with_tabcontrol
   * https://www.youtube.com/watch?v=Ql1bNC4xqQY&t=1s
+  * https://stackoverflow.com/questions/13412315/wpf-prism-preventing-tab-switching-using-iconfirmnavigationrequest-not-working
 * Upgrade to Avalonia v11.x
