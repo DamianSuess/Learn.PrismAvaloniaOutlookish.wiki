@@ -32,3 +32,5 @@ If you'd like to add a feature, create an issue and/or an accompanying PR, so we
   * [Mastering TabControl - PluralSight](https://app.pluralsight.com/library/courses/prism-mastering-tabcontrol/table-of-contents)
   * [Preventing Tab Switching with IConfirmNavigationRequest- StackOverflow](https://stackoverflow.com/questions/13412315/wpf-prism-preventing-tab-switching-using-iconfirmnavigationrequest-not-working)
 * Upgrade to Avalonia v11.x
+* [Avalonia XAML Behaviors](https://github.com/AvaloniaUI/Avalonia.Xaml.Behaviors)
+  * XAML Event Triggers to command bindings
