@@ -9,6 +9,7 @@ If you'd like to add a feature, create an issue and/or an accompanying PR, so we
 * The code should be simple and minimalistic
 * Use clean and concise formatting
 * Keep the code self-contained, so that it can be easily copied/pasted into other projects.
+* Try not to rely on 3rd-party controls. Keep this Prism.Avalonia and Avalonia specific.
 
 ## Features
 
@@ -22,3 +23,5 @@ If you'd like to add a feature, create an issue and/or an accompanying PR, so we
 ## Future Features
 
 * Tabbed Page Active Aware Behavior
+  * https://github.com/PrismLibrary/Prism/blob/master/src/Maui/Prism.Maui/Behaviors/MultiPageActiveAwareBehavior.cs
+  * https://gist.github.com/tiesmaster/cf9e808e744e8f0cc2f4#file-iregionhostedintabcontrolaware-cs
