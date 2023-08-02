@@ -25,3 +25,4 @@ If you'd like to add a feature, create an issue and/or an accompanying PR, so we
 * Tabbed Page Active Aware Behavior
   * https://github.com/PrismLibrary/Prism/blob/master/src/Maui/Prism.Maui/Behaviors/MultiPageActiveAwareBehavior.cs
   * https://gist.github.com/tiesmaster/cf9e808e744e8f0cc2f4#file-iregionhostedintabcontrolaware-cs
+* Upgrade to Avalonia v11.x
